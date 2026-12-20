@@ -1,0 +1,4 @@
+genlayer-py==0.19.2
+genlayer-test==0.30.2
+genvm-linter==0.12.0rc1
+cloudpickle==3.1.3

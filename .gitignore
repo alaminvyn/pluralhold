@@ -1,0 +1,15 @@
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+dist/
+.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+keystores/
+wallets/

@@ -1,0 +1,72 @@
+{
+  "step": "clarify",
+  "checked_at_utc": "2026-12-20T13:52:05.520305+00:00",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "source_sha256": "473598c8f67e50b61d0573a0b0d1d01e5a2a8ed2d1350789186e8ceaa36f5fed",
+  "application_recipient": "0xc39e6d7FC813ab7Fe758510F776ed2110F2EEa69",
+  "method": "clarify",
+  "args": [
+    1,
+    "For the rebooting laptop, use a remote video call only."
+  ],
+  "wallet_balance_wei": "589996092977499959741",
+  "protocol_deposit_wei": "94666200002588",
+  "estimated_gross_max_wei": "94666200002588",
+  "valid_until": 1797775024,
+  "simulation_execution": "SUCCESS",
+  "expected_revert": null,
+  "fees": {
+    "distribution": {
+      "leaderTimeunitsAllocation": 100,
+      "validatorTimeunitsAllocation": 200,
+      "appealRounds": 0,
+      "executionBudgetPerRound": 94666200000000,
+      "executionConsumed": 0,
+      "totalMessageFees": 0,
+      "rotations": [
+        0
+      ],
+      "maxPriceGenPerTimeUnit": 2,
+      "storageFeeMaxGasPrice": 300000000,
+      "receiptFeeMaxGasPrice": 300000000
+    },
+    "feeValue": 94666200002588
+  },
+  "before": {
+    "inventory": {
+      "categories": [
+        {
+          "available": 0,
+          "capacity": 1,
+          "id": "A",
+          "service": "Remote laptop troubleshooting by video call"
+        },
+        {
+          "available": 0,
+          "capacity": 1,
+          "id": "B",
+          "service": "On-site laptop troubleshooting by a visiting technician"
+        }
+      ],
+      "ttl_seconds": 3600
+    },
+    "requester": {
+      "authorized": true,
+      "last_nonce": 1
+    },
+    "nonce_1": {
+      "active": true,
+      "categories": [
+        "A",
+        "B"
+      ],
+      "expires_at": 1797778081,
+      "id": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b:1",
+      "requester": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b"
+    },
+    "nonce_2": null
+  },
+  "wallet_nonce": 47,
+  "valid_until_utc": "2026-12-20T13:57:04+00:00"
+}

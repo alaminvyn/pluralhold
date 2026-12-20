@@ -1,0 +1,63 @@
+{
+  "step": "reserve",
+  "checked_at_utc": "2026-12-20T13:45:04.355456+00:00",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "source_sha256": "473598c8f67e50b61d0573a0b0d1d01e5a2a8ed2d1350789186e8ceaa36f5fed",
+  "application_recipient": "0xc39e6d7FC813ab7Fe758510F776ed2110F2EEa69",
+  "method": "reserve",
+  "args": [
+    1,
+    "A laptop keeps rebooting. I need troubleshooting and could use either a remote video call or an on-site technician."
+  ],
+  "wallet_balance_wei": "589996171636749960564",
+  "protocol_deposit_wei": "94679100002588",
+  "estimated_gross_max_wei": "94679100002588",
+  "valid_until": 1797774603,
+  "simulation_execution": "SUCCESS",
+  "expected_revert": null,
+  "fees": {
+    "distribution": {
+      "leaderTimeunitsAllocation": 100,
+      "validatorTimeunitsAllocation": 200,
+      "appealRounds": 0,
+      "executionBudgetPerRound": 94679100000000,
+      "executionConsumed": 0,
+      "totalMessageFees": 0,
+      "rotations": [
+        0
+      ],
+      "maxPriceGenPerTimeUnit": 2,
+      "storageFeeMaxGasPrice": 300000000,
+      "receiptFeeMaxGasPrice": 300000000
+    },
+    "feeValue": 94679100002588
+  },
+  "before": {
+    "inventory": {
+      "categories": [
+        {
+          "available": 1,
+          "capacity": 1,
+          "id": "A",
+          "service": "Remote laptop troubleshooting by video call"
+        },
+        {
+          "available": 1,
+          "capacity": 1,
+          "id": "B",
+          "service": "On-site laptop troubleshooting by a visiting technician"
+        }
+      ],
+      "ttl_seconds": 3600
+    },
+    "requester": {
+      "authorized": true,
+      "last_nonce": 0
+    },
+    "nonce_1": null,
+    "nonce_2": null
+  },
+  "wallet_nonce": 46,
+  "valid_until_utc": "2026-12-20T13:50:03+00:00"
+}

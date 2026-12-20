@@ -1,0 +1,137 @@
+{
+  "step": "deploy",
+  "checked_at_utc": "2026-12-20T13:20:18.542268+00:00",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "source_sha256": "473598c8f67e50b61d0573a0b0d1d01e5a2a8ed2d1350789186e8ceaa36f5fed",
+  "application_recipient": "0x0000000000000000000000000000000000000000",
+  "method": null,
+  "args": [
+    "[[\"A\",\"Remote laptop troubleshooting by video call\",1],[\"B\",\"On-site laptop troubleshooting by a visiting technician\",1]]",
+    3600,
+    "[]"
+  ],
+  "wallet_balance_wei": "589996250356499961387",
+  "protocol_deposit_wei": "94732500002588",
+  "estimated_gross_max_wei": "94732500002588",
+  "valid_until": 1797773117,
+  "simulation_execution": "SUCCESS",
+  "expected_revert": null,
+  "fees": {
+    "distribution": {
+      "leaderTimeunitsAllocation": 100,
+      "validatorTimeunitsAllocation": 200,
+      "appealRounds": 0,
+      "executionBudgetPerRound": 94732500000000,
+      "executionConsumed": 0,
+      "totalMessageFees": 0,
+      "rotations": [
+        0
+      ],
+      "maxPriceGenPerTimeUnit": 2,
+      "storageFeeMaxGasPrice": 300000000,
+      "receiptFeeMaxGasPrice": 300000000
+    },
+    "feeValue": 94732500002588
+  },
+  "before": null,
+  "schema": {
+    "ctor": {
+      "params": [
+        [
+          "catalog_json",
+          "string"
+        ],
+        [
+          "ttl_seconds",
+          "int"
+        ],
+        [
+          "requesters_json",
+          "string"
+        ]
+      ],
+      "kwparams": {}
+    },
+    "methods": {
+      "cancel": {
+        "params": [
+          [
+            "nonce",
+            "int"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "null",
+        "payable": false
+      },
+      "clarify": {
+        "params": [
+          [
+            "nonce",
+            "int"
+          ],
+          [
+            "clarification",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "string",
+        "payable": false
+      },
+      "inventory": {
+        "params": [],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "string"
+      },
+      "requester_status": {
+        "params": [
+          [
+            "requester",
+            "address"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "string"
+      },
+      "reservation": {
+        "params": [
+          [
+            "requester",
+            "address"
+          ],
+          [
+            "nonce",
+            "int"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "string"
+      },
+      "reserve": {
+        "params": [
+          [
+            "nonce",
+            "int"
+          ],
+          [
+            "request",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "string",
+        "payable": false
+      }
+    }
+  },
+  "explorer": "https://explorer-studio.genlayer.com/",
+  "scope": "Read-only deployment simulation. No signed submission."
+}

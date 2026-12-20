@@ -1,0 +1,64 @@
+{
+  "step": "clarify",
+  "checked_at_utc": "2026-12-20T13:54:24.680469+00:00",
+  "network": "Studionet",
+  "chain_id": 61999,
+  "address": "0xc39e6d7FC813ab7Fe758510F776ed2110F2EEa69",
+  "evm_hash": "0xfcfb2dc429c217f79a562bfc884bcb951b72c34475fcb5b71991cf5c39d658b6",
+  "protocol_id": "0xfcfb2dc429c217f79a562bfc884bcb951b72c34475fcb5b71991cf5c39d658b6",
+  "explorer_transaction": "https://explorer-studio.genlayer.com/tx/0xfcfb2dc429c217f79a562bfc884bcb951b72c34475fcb5b71991cf5c39d658b6",
+  "explorer_contract": "https://explorer-studio.genlayer.com/address/0xc39e6d7FC813ab7Fe758510F776ed2110F2EEa69",
+  "status": "FINALIZED",
+  "consensus_result": "MAJORITY_AGREE",
+  "execution_result": "FINISHED_WITH_RETURN",
+  "genvm_execution": "SUCCESS",
+  "expected_revert": null,
+  "sender": "0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B",
+  "method": "clarify",
+  "args": [
+    1,
+    "For the rebooting laptop, use a remote video call only."
+  ],
+  "protocol_fee_paid_wei": "94666200002588",
+  "evm_gas_used": 8000000,
+  "evm_effective_gas_price_wei": 0,
+  "source_sha256": "473598c8f67e50b61d0573a0b0d1d01e5a2a8ed2d1350789186e8ceaa36f5fed",
+  "deployed_source_sha256": null,
+  "finalized_readback": {
+    "inventory": {
+      "categories": [
+        {
+          "available": 0,
+          "capacity": 1,
+          "id": "A",
+          "service": "Remote laptop troubleshooting by video call"
+        },
+        {
+          "available": 1,
+          "capacity": 1,
+          "id": "B",
+          "service": "On-site laptop troubleshooting by a visiting technician"
+        }
+      ],
+      "ttl_seconds": 3600
+    },
+    "requester": {
+      "authorized": true,
+      "last_nonce": 1
+    },
+    "nonce_1": {
+      "active": true,
+      "categories": [
+        "A"
+      ],
+      "expires_at": 1797778081,
+      "id": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b:1",
+      "requester": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b"
+    },
+    "nonce_2": null
+  },
+  "gross_before_refunds_wei": "94666200002588",
+  "quoted_gross_max_wei": "94666200002588",
+  "deposit_matches_quote": true,
+  "original_expiry_preserved": true
+}

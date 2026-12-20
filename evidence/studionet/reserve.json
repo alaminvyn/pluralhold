@@ -1,0 +1,64 @@
+{
+  "step": "reserve",
+  "checked_at_utc": "2026-12-20T13:48:41.491484+00:00",
+  "network": "Studionet",
+  "chain_id": 61999,
+  "address": "0xc39e6d7FC813ab7Fe758510F776ed2110F2EEa69",
+  "evm_hash": "0x148f8342dd01629a29bd9a1551aaee5e546a7ea480746b1363d1064e7c623d10",
+  "protocol_id": "0x148f8342dd01629a29bd9a1551aaee5e546a7ea480746b1363d1064e7c623d10",
+  "explorer_transaction": "https://explorer-studio.genlayer.com/tx/0x148f8342dd01629a29bd9a1551aaee5e546a7ea480746b1363d1064e7c623d10",
+  "explorer_contract": "https://explorer-studio.genlayer.com/address/0xc39e6d7FC813ab7Fe758510F776ed2110F2EEa69",
+  "status": "FINALIZED",
+  "consensus_result": "MAJORITY_AGREE",
+  "execution_result": "FINISHED_WITH_RETURN",
+  "genvm_execution": "SUCCESS",
+  "expected_revert": null,
+  "sender": "0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B",
+  "method": "reserve",
+  "args": [
+    1,
+    "A laptop keeps rebooting. I need troubleshooting and could use either a remote video call or an on-site technician."
+  ],
+  "protocol_fee_paid_wei": "94679100002588",
+  "evm_gas_used": 8000000,
+  "evm_effective_gas_price_wei": 0,
+  "source_sha256": "473598c8f67e50b61d0573a0b0d1d01e5a2a8ed2d1350789186e8ceaa36f5fed",
+  "deployed_source_sha256": null,
+  "finalized_readback": {
+    "inventory": {
+      "categories": [
+        {
+          "available": 0,
+          "capacity": 1,
+          "id": "A",
+          "service": "Remote laptop troubleshooting by video call"
+        },
+        {
+          "available": 0,
+          "capacity": 1,
+          "id": "B",
+          "service": "On-site laptop troubleshooting by a visiting technician"
+        }
+      ],
+      "ttl_seconds": 3600
+    },
+    "requester": {
+      "authorized": true,
+      "last_nonce": 1
+    },
+    "nonce_1": {
+      "active": true,
+      "categories": [
+        "A",
+        "B"
+      ],
+      "expires_at": 1797778081,
+      "id": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b:1",
+      "requester": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b"
+    },
+    "nonce_2": null
+  },
+  "gross_before_refunds_wei": "94679100002588",
+  "quoted_gross_max_wei": "94679100002588",
+  "deposit_matches_quote": true
+}
